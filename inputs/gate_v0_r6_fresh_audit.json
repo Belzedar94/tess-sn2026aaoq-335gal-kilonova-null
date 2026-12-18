@@ -1,0 +1,248 @@
+{
+  "timestamp_utc": "2026-12-18T18:30:05.714940+00:00",
+  "scope_note": "Dated live negative search across public indices/APIs/PR metadata; unindexed work, private submissions, binary attachments, and later changes remain possible.",
+  "checks": {
+    "skydex_live_github": {
+      "fetched_utc": "2026-12-18T18:30:08.006398+00:00",
+      "main_sha": "3d07fa274923de97dedc40e821280edc61f5abb0",
+      "main_commit_date": "2026-12-18T18:21:58Z",
+      "n_open_prs": 14,
+      "open_pr_numbers": [
+        2277,
+        2260,
+        2199,
+        2176,
+        2140,
+        2028,
+        2004,
+        2003,
+        1914,
+        1726,
+        1640,
+        1574,
+        1571,
+        1570
+      ],
+      "open_prs": [
+        {
+          "number": 2277,
+          "title": "Potential planet in the habitable zone",
+          "head_sha": "e067a0e98dda621ba266c67775aeb54706dc20c3",
+          "updated_at": "2026-12-18T18:05:24Z"
+        },
+        {
+          "number": 2260,
+          "title": "Roman WFI 1089 \u00b7 J120255.1\u2212191005, a five-epoch moving-object candidate",
+          "head_sha": "bf25368bc67a93f6f5d036bd96dab93eda52f7ef",
+          "updated_at": "2026-12-18T15:32:24Z"
+        },
+        {
+          "number": 2199,
+          "title": "Roman WFI 1089 \u00b7 J120157.2\u2212191500, a slow-moving candidate in seven exposures",
+          "head_sha": "bd846dbc43e0347d6a6c9a3024e24d734abe3bc9",
+          "updated_at": "2026-12-18T08:21:42Z"
+        },
+        {
+          "number": 2176,
+          "title": "Add finding: Gaia DR4 2193239588173870464 (2+2 quadruple candidate)",
+          "head_sha": "39254fc4d45f96347bc86b0f9059b5cdee2586b6",
+          "updated_at": "2026-12-18T04:15:24Z"
+        },
+        {
+          "number": 2140,
+          "title": "Correction: WBC6 checks leave two strong candidates in gaia-dr4-uncatalogued-wide-companions",
+          "head_sha": "6833af4232280e48d61045e5c03fb6339e28277e",
+          "updated_at": "2026-12-17T19:52:24Z"
+        },
+        {
+          "number": 2028,
+          "title": "DECam DEEP HDU 31-38: KBO0010-KBO0011 & MBA0052-MBA0060 (11-Object Batch)",
+          "head_sha": "729f909e15ba9a0d08a6fdb416e72ca2aadf51bd",
+          "updated_at": "2026-12-17T03:17:39Z"
+        },
+        {
+          "number": 2004,
+          "title": "Use a sample subscriber for weekly digest previews",
+          "head_sha": "350214e30b94b3b085ffdc4e384a2d23550d409c",
+          "updated_at": "2026-12-17T00:03:53Z"
+        },
+        {
+          "number": 2003,
+          "title": "Speed up finding audits and correct catalog and submission checks",
+          "head_sha": "d3a4719f7cae668af8bce6292b27ae3bbbb1fc62",
+          "updated_at": "2026-12-17T00:03:51Z"
+        },
+        {
+          "number": 1914,
+          "title": "DECam DEEP HDU 23-30 KBO0007-KBO0009 & Sub-km MBAs (12-Object Batch)",
+          "head_sha": "e418d2a0df20abcde22771abf4dfebd861146b71",
+          "updated_at": "2026-12-16T14:31:54Z"
+        },
+        {
+          "number": 1726,
+          "title": "DECam DEEP HDU 19-22 KBO0006 & Sub-km MBAs (9-Object Batch)",
+          "head_sha": "4086d083667cc55481df82c4eb7e5dc1023e4403",
+          "updated_at": "2026-12-15T14:23:17Z"
+        },
+        {
+          "number": 1640,
+          "title": "DECam DEEP HDU 15-18 KBO0005 & Sub-km MBAs (6-Object Batch)",
+          "head_sha": "a978f797b6c927a3d07971e717999b91cef2e6b5",
+          "updated_at": "2026-12-15T00:29:14Z"
+        },
+        {
+          "number": 1574,
+          "title": "Add EUCL J040600.31-482034.9 (10-epoch Euclid EDF-S nuclear transient candidate)",
+          "head_sha": "5f80a08d31bc9826e53a0e2475fd42a525908d78",
+          "updated_at": "2026-12-17T23:20:25Z"
+        },
+        {
+          "number": 1571,
+          "title": "Add CatWISE2020 proper-motion zero-point drift and false-positive audit",
+          "head_sha": "30f24fc9bdced0bf76eded8ce9739d886c945c90",
+          "updated_at": "2026-12-14T17:38:25Z"
+        },
+        {
+          "number": 1570,
+          "title": "Add Euclid DR1 SPE slitless redshift reliability audit",
+          "head_sha": "6397ffb5d9ec390e5906e9c1b6f80a5e3340a21e",
+          "updated_at": "2026-12-14T17:38:22Z"
+        }
+      ],
+      "open_pr_title_hits": {
+        "2026aaoq": 0,
+        "GOTO26itj": 0,
+        "ATLAS26kvb": 0,
+        "J012132.97-371441.7": 0
+      }
+    },
+    "skydex_live_site": {
+      "fetched_utc": "2026-12-18T18:30:10.278343+00:00",
+      "llms_txt_http": 200,
+      "llms_txt_bytes": 502000,
+      "llms_hits": {
+        "2026aaoq": 0,
+        "GOTO26itj": 0,
+        "ATLAS26kvb": 0,
+        "J012132.97-371441.7": 0
+      },
+      "hunt_txt_http": 200,
+      "hunt_txt_bytes": 3228,
+      "hunt_hits": {
+        "2026aaoq": 0,
+        "GOTO26itj": 0,
+        "ATLAS26kvb": 0,
+        "J012132.97-371441.7": 0
+      },
+      "positive_controls_verified": {
+        "tess-ffi-nearby-galaxy-kilonova-search-and-rate-bound": true,
+        "tess-cvz-extended-kilonova-null": true
+      }
+    },
+    "tns_live_object": {
+      "fetched_utc": "2026-12-18T18:30:12.174571+00:00",
+      "url": "https://www.wis-tns.org/object/2026aaoq",
+      "http": 200,
+      "bytes": 99796,
+      "positive_id_verified": true
+    },
+    "sciscape_live": {
+      "2026aaoq": {
+        "http": 200,
+        "count": 0
+      },
+      "GOTO26itj": {
+        "http": 200,
+        "count": 0
+      },
+      "ATLAS26kvb": {
+        "http": 200,
+        "count": 0
+      },
+      "J012132.97-371441.7": {
+        "http": 200,
+        "count": 0
+      },
+      "TESS kilonova": {
+        "http": 200,
+        "count": 1
+      }
+    },
+    "zenodo_live": {
+      "2026aaoq": {
+        "http": 200,
+        "total": 0
+      },
+      "GOTO26itj": {
+        "http": 200,
+        "total": 0
+      },
+      "ATLAS26kvb": {
+        "http": 200,
+        "total": 0
+      },
+      "J012132.97-371441.7": {
+        "http": 200,
+        "total": 0
+      },
+      "AT2017gfo": {
+        "http": 200,
+        "total": 25
+      },
+      "TESS AND kilonova": {
+        "http": 200,
+        "total": 1
+      }
+    },
+    "arxiv_live": {
+      "2026aaoq": {
+        "http": 200,
+        "entries": 0
+      },
+      "GOTO26itj": {
+        "http": 200,
+        "entries": 0
+      },
+      "ATLAS26kvb": {
+        "http": 200,
+        "entries": 0
+      },
+      "J012132.97-371441.7": {
+        "http": 200,
+        "entries": 0
+      }
+    },
+    "crossref_live": {
+      "2026aaoq": {
+        "http": 200,
+        "total": 0
+      },
+      "GOTO26itj": {
+        "http": 200,
+        "total": 0
+      },
+      "ATLAS26kvb": {
+        "http": 200,
+        "total": 0
+      }
+    },
+    "hence_sitemap": {
+      "http": 200,
+      "bytes": 10109,
+      "has_2026aaoq": false,
+      "has_goto26itj": false
+    },
+    "first_light_home": {
+      "http": 200,
+      "bytes": 216968,
+      "has_2026aaoq": false,
+      "has_goto26itj": false
+    },
+    "first_light_feed": {
+      "http": 200,
+      "bytes": 14118,
+      "has_2026aaoq": false,
+      "has_goto26itj": false
+    }
+  }
+}

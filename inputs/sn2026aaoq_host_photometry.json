@@ -1,0 +1,19 @@
+{
+  "sn_ra": 20.3870708,
+  "sn_dec": -37.2442436,
+  "z": 0.03145,
+  "dL_mpc": 142.67,
+  "kpc_per_arcsec": 0.6502,
+  "wisea_sep_arcsec": 2.58,
+  "wisea_proj_offset_kpc": 1.67,
+  "irsa_allwise_http": 200,
+  "irsa_allwise": [
+    "designation,ra,dec,w1mpro,w1sigmpro,w2mpro,w2sigmpro,w3mpro,w3sigmpro",
+    "J012132.97-371441.7,20.3874014,-37.2449293,17.231,0.126,17.146,,12.766,"
+  ],
+  "skymapper_http": 200,
+  "skymapper_dr4": [
+    "object_id,raj2000,dej2000,g_psf,r_psf,i_psf,z_psf,g_petro,r_petro,i_petro,z_petro",
+    "1012986297,20.38727,-37.244873,19.1403,18.825,,,18.7507,18.6979,,"
+  ]
+}

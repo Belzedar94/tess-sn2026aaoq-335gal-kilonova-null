@@ -1,0 +1,669 @@
+{
+  "ra_tns": 20.3870708,
+  "dec_tns": -37.2442436,
+  "btjd_goto_tdb": 4288.119865687,
+  "sectors": {
+    "S105": {
+      "data_rel": 143,
+      "camera": 3,
+      "ccd": 4,
+      "x_det": 1391.1099,
+      "y_det": 1324.6878,
+      "n_raw_frames": 11652,
+      "n_quality_zero": 9601,
+      "n_retained": 9372,
+      "quality_bit_counts": {
+        "0": 9601,
+        "32": 5,
+        "40": 3,
+        "128": 1023,
+        "172": 1,
+        "2048": 361,
+        "18432": 657,
+        "18564": 1
+      },
+      "btjd_first": 4206.653579,
+      "btjd_last": 4232.884631,
+      "dt_first": -81.46629,
+      "dt_last": -55.23523,
+      "span_days": 26.23105,
+      "icrf_corr_vs_tesscut_sec": [
+        12.764,
+        17.36
+      ],
+      "ecl_vs_icrf_max_diff_us": 0.0,
+      "blind_pass": false,
+      "blind_mf_snr": 6.122,
+      "blind_fail_reason": "low_mf_snr|short_consec|low_global_peak|orbital_repeat_6p85_13p7d|abs_ctrl_veto",
+      "n_gaps_gt_1h": 11,
+      "max_gap_hours": 45.28,
+      "gaps_gt_1h": [
+        {
+          "t_start_btjd": 4211.929434,
+          "t_end_btjd": 4212.147042,
+          "dt_start": -76.19043,
+          "dt_end": -75.97282,
+          "dur_hours": 5.223
+        },
+        {
+          "t_start_btjd": 4218.832708,
+          "t_end_btjd": 4220.719411,
+          "dt_start": -69.28716,
+          "dt_end": -67.40045,
+          "dur_hours": 45.281
+        },
+        {
+          "t_start_btjd": 4225.61792,
+          "t_end_btjd": 4225.701259,
+          "dt_start": -62.50195,
+          "dt_end": -62.41861,
+          "dur_hours": 2.0
+        },
+        {
+          "t_start_btjd": 4225.860993,
+          "t_end_btjd": 4226.078602,
+          "dt_start": -62.25887,
+          "dt_end": -62.04126,
+          "dur_hours": 5.223
+        },
+        {
+          "t_start_btjd": 4231.791969,
+          "t_end_btjd": 4231.845213,
+          "dt_start": -56.3279,
+          "dt_end": -56.27465,
+          "dur_hours": 1.278
+        },
+        {
+          "t_start_btjd": 4232.06745,
+          "t_end_btjd": 4232.153104,
+          "dt_start": -56.05242,
+          "dt_end": -55.96676,
+          "dur_hours": 2.056
+        },
+        {
+          "t_start_btjd": 4232.192458,
+          "t_end_btjd": 4232.373025,
+          "dt_start": -55.92741,
+          "dt_end": -55.74684,
+          "dur_hours": 4.334
+        },
+        {
+          "t_start_btjd": 4232.40312,
+          "t_end_btjd": 4232.474883,
+          "dt_start": -55.71675,
+          "dt_end": -55.64498,
+          "dur_hours": 1.722
+        },
+        {
+          "t_start_btjd": 4232.558222,
+          "t_end_btjd": 4232.708694,
+          "dt_start": -55.56164,
+          "dt_end": -55.41117,
+          "dur_hours": 3.611
+        },
+        {
+          "t_start_btjd": 4232.708694,
+          "t_end_btjd": 4232.761938,
+          "dt_start": -55.41117,
+          "dt_end": -55.35793,
+          "dur_hours": 1.278
+        },
+        {
+          "t_start_btjd": 4232.761938,
+          "t_end_btjd": 4232.880001,
+          "dt_start": -55.35793,
+          "dt_end": -55.23986,
+          "dur_hours": 2.834
+        }
+      ]
+    },
+    "S106": {
+      "data_rel": 144,
+      "camera": 2,
+      "ccd": 2,
+      "x_det": 564.1353,
+      "y_det": 581.1472,
+      "n_raw_frames": 10982,
+      "n_quality_zero": 9686,
+      "n_retained": 9437,
+      "quality_bit_counts": {
+        "0": 9686,
+        "8": 1,
+        "32": 4,
+        "40": 1,
+        "128": 136,
+        "132": 1,
+        "168": 2,
+        "2048": 269,
+        "2080": 2,
+        "2216": 1,
+        "18432": 879
+      },
+      "btjd_first": 4234.921812,
+      "btjd_last": 4261.872519,
+      "dt_first": -53.19805,
+      "dt_last": -26.24735,
+      "span_days": 26.95071,
+      "icrf_corr_vs_tesscut_sec": [
+        -21.822,
+        -16.338
+      ],
+      "ecl_vs_icrf_max_diff_us": 0.0,
+      "blind_pass": false,
+      "blind_mf_snr": 5.373,
+      "blind_fail_reason": "low_mf_snr|short_consec|low_global_peak|orbital_repeat_6p85_13p7d|abs_ctrl_veto",
+      "n_gaps_gt_1h": 3,
+      "max_gap_hours": 62.73,
+      "gaps_gt_1h": [
+        {
+          "t_start_btjd": 4240.044851,
+          "t_end_btjd": 4240.264773,
+          "dt_start": -48.07501,
+          "dt_end": -47.85509,
+          "dur_hours": 5.278
+        },
+        {
+          "t_start_btjd": 4247.556899,
+          "t_end_btjd": 4249.559329,
+          "dt_start": -40.56297,
+          "dt_end": -38.56054,
+          "dur_hours": 48.058
+        },
+        {
+          "t_start_btjd": 4252.307182,
+          "t_end_btjd": 4254.920764,
+          "dt_start": -35.81268,
+          "dt_end": -33.1991,
+          "dur_hours": 62.726
+        }
+      ]
+    },
+    "S107": {
+      "data_rel": 145,
+      "camera": 2,
+      "ccd": 4,
+      "x_det": 1365.0865,
+      "y_det": 653.1287,
+      "n_raw_frames": 12123,
+      "n_quality_zero": 10481,
+      "n_retained": 9970,
+      "quality_bit_counts": {
+        "0": 10481,
+        "32": 6,
+        "40": 2,
+        "128": 169,
+        "168": 2,
+        "2048": 603,
+        "18432": 860
+      },
+      "btjd_first": 4262.094752,
+      "btjd_last": 4290.776333,
+      "dt_first": -26.02511,
+      "dt_last": 2.65647,
+      "span_days": 28.68158,
+      "icrf_corr_vs_tesscut_sec": [
+        8.168,
+        17.43
+      ],
+      "ecl_vs_icrf_max_diff_us": 0.0,
+      "blind_pass": true,
+      "blind_mf_snr": 15.974,
+      "blind_fail_reason": "PASS",
+      "n_gaps_gt_1h": 5,
+      "max_gap_hours": 58.17,
+      "gaps_gt_1h": [
+        {
+          "t_start_btjd": 4262.363282,
+          "t_end_btjd": 4264.513847,
+          "dt_start": -25.75658,
+          "dt_end": -23.60602,
+          "dur_hours": 51.614
+        },
+        {
+          "t_start_btjd": 4268.956191,
+          "t_end_btjd": 4269.176108,
+          "dt_start": -19.16367,
+          "dt_end": -18.94376,
+          "dur_hours": 5.278
+        },
+        {
+          "t_start_btjd": 4276.262036,
+          "t_end_btjd": 4276.484264,
+          "dt_start": -11.85783,
+          "dt_end": -11.6356,
+          "dur_hours": 5.333
+        },
+        {
+          "t_start_btjd": 4276.822237,
+          "t_end_btjd": 4279.245929,
+          "dt_start": -11.29763,
+          "dt_end": -8.87394,
+          "dur_hours": 58.169
+        },
+        {
+          "t_start_btjd": 4283.546996,
+          "t_end_btjd": 4283.759966,
+          "dt_start": -4.57287,
+          "dt_end": -4.3599,
+          "dur_hours": 5.111
+        }
+      ]
+    }
+  },
+  "s107_pca_vs_prf_mask_diff": {
+    "pca_only_ffi_files": [
+      "tess2026238174548-s0107-2-4-0309-s_ffi"
+    ],
+    "prf_only_ffi_files": []
+  },
+  "prf_enclosed_fractions": {
+    "f_enc_7x7": 0.973602,
+    "f_enc_3x3": 0.826856,
+    "ap_corr_7x7_mag": -0.02905,
+    "ap_corr_3x3_mag": -0.20642
+  },
+  "local_field_star_zp": {
+    "n_standards": 2,
+    "median_zp_emp_vega": 20.4203,
+    "half_diff_unrounded_vega": 0.01579,
+    "nominal_heasarc_zp_vega": 20.44,
+    "delta_zp_emp_minus_nom": -0.0197,
+    "caveat": "Local consistency check on 2 isolated field stars only; does not establish absolute uncertainty or transient color term.",
+    "standards": [
+      {
+        "source_id": "5012681005750533376",
+        "gmag": 15.563,
+        "bp_rp": 1.462,
+        "T_tic_vega": 14.843,
+        "flux_tot_es": 167.74,
+        "f_enc_5x5": 0.946,
+        "zp_emp_vega": 20.40454,
+        "sep_from_sn_arcsec": 55.4,
+        "pre_to_post_centroid_shift_px": [
+          0.0095,
+          -0.0298
+        ]
+      },
+      {
+        "source_id": "5012681040110271616",
+        "gmag": 15.135,
+        "bp_rp": 1.183,
+        "T_tic_vega": 14.5334,
+        "flux_tot_es": 229.66,
+        "f_enc_5x5": 0.9377,
+        "zp_emp_vega": 20.43613,
+        "sep_from_sn_arcsec": 83.5,
+        "pre_to_post_centroid_shift_px": [
+          0.0141,
+          -0.0361
+        ]
+      }
+    ]
+  },
+  "sky_and_neighbor_diagnostics": {
+    "target_post_mean_es": 14.407,
+    "neighbor_post_mean_es": -0.03,
+    "outer_sky_pm1d_onset_min_med_max": [
+      81.714,
+      82.126,
+      82.503
+    ],
+    "outer_sky_m6_to_m5d_median": 94.372,
+    "outer_sky_at_m8p82d_median": 355.56,
+    "outer_sky_at_m8p40d_median": 251.68,
+    "cond_cols": 3.02,
+    "cond_plane": 2.44,
+    "neighbors_fit": [
+      {
+        "source_id": "5012681830384332672",
+        "sep_arcsec": 19.641,
+        "gmag": 20.434,
+        "var_flag": "NOT_AVAILABLE"
+      }
+    ]
+  },
+  "matched_window_centroid": {
+    "window_post_dt_tdb": [
+      0.0,
+      2.6
+    ],
+    "window_pre_dt_tdb": [
+      -6.5,
+      -2.1
+    ],
+    "n_post_frames": 1017,
+    "n_pre_frames": 1770,
+    "reference_coords": "current_ATLAS_TNS_20.3870708_-37.2442436",
+    "xc_rel": 0.0865,
+    "yc_rel": 0.1287,
+    "ring_sky_fit": {
+      "dx_px": 0.0166,
+      "dy_px": 0.005,
+      "dr_px": 0.0173,
+      "dr_arcsec_wcs": 0.353,
+      "amp_es": 17.07,
+      "resid_rms_es": 0.392,
+      "resid_std_es": 0.388,
+      "resid_max_abs_es": 2.046
+    },
+    "joint_column_sky_fit": {
+      "dx_px": 0.0915,
+      "dy_px": 0.0048,
+      "dr_arcsec_wcs": 1.849
+    },
+    "day_split_fits": [
+      {
+        "window_dt": [
+          0.0,
+          1.0
+        ],
+        "dr_arcsec_wcs": 0.364,
+        "dx_px": 0.0124,
+        "dy_px": 0.0126
+      },
+      {
+        "window_dt": [
+          1.0,
+          2.0
+        ],
+        "dr_arcsec_wcs": 0.498,
+        "dx_px": 0.0246,
+        "dy_px": 0.0015
+      },
+      {
+        "window_dt": [
+          2.0,
+          2.65
+        ],
+        "dr_arcsec_wcs": 0.664,
+        "dx_px": 0.0246,
+        "dy_px": -0.023
+      }
+    ],
+    "stamp_7x7_es": [
+      [
+        -0.0601,
+        -0.0988,
+        -0.0559,
+        0.0153,
+        -0.0518,
+        -0.1762,
+        -0.2207
+      ],
+      [
+        0.0665,
+        -0.0693,
+        0.1215,
+        0.0484,
+        0.079,
+        -0.0764,
+        0.0309
+      ],
+      [
+        0.0399,
+        0.013,
+        0.1933,
+        1.3396,
+        0.7339,
+        0.0147,
+        -0.1725
+      ],
+      [
+        0.0025,
+        -0.0338,
+        1.3092,
+        4.8029,
+        1.9447,
+        0.2778,
+        -0.0517
+      ],
+      [
+        -0.0829,
+        0.0379,
+        0.7234,
+        1.8961,
+        1.2938,
+        0.3142,
+        -0.085
+      ],
+      [
+        -0.188,
+        -0.0283,
+        -0.021,
+        0.2759,
+        1.3893,
+        0.8625,
+        0.0627
+      ],
+      [
+        -0.1843,
+        -0.0934,
+        0.78,
+        -0.0739,
+        -1.9889,
+        -0.3654,
+        -0.2537
+      ]
+    ],
+    "resid_7x7_es": [
+      [
+        -0.064,
+        -0.1049,
+        -0.0647,
+        0.0043,
+        -0.0639,
+        -0.1869,
+        -0.2268
+      ],
+      [
+        0.0532,
+        -0.0918,
+        0.0856,
+        -0.0276,
+        -0.0342,
+        -0.1495,
+        0.0151
+      ],
+      [
+        0.0157,
+        -0.0523,
+        -0.0902,
+        0.152,
+        -0.1088,
+        -0.1769,
+        -0.2014
+      ],
+      [
+        -0.0276,
+        -0.1754,
+        -0.0789,
+        0.1053,
+        -0.1988,
+        -0.0027,
+        -0.0854
+      ],
+      [
+        -0.1094,
+        -0.061,
+        -0.0003,
+        -0.0885,
+        0.0572,
+        0.1665,
+        -0.1096
+      ],
+      [
+        -0.212,
+        -0.0939,
+        -0.1845,
+        -0.0023,
+        1.1599,
+        0.8014,
+        0.0448
+      ],
+      [
+        -0.1999,
+        -0.1263,
+        0.7342,
+        -0.1243,
+        -2.0461,
+        -0.3947,
+        -0.2648
+      ]
+    ]
+  },
+  "controls_and_nulls": {
+    "target_mean_post_es": 14.407,
+    "target_window_stat": 159.88,
+    "target_matched_2prf_rise_dchi2": 15509.41,
+    "max_ctrl_matched_2prf_rise_dchi2": 46.09,
+    "spatial_8_controls": [
+      {
+        "dx": -4,
+        "dy": -4,
+        "same_column_as_sn": false,
+        "mean_post_es": -0.171,
+        "pk_1d_es": -0.113,
+        "window_stat": -2.02,
+        "matched_2prf_rise_dchi2": 0.0
+      },
+      {
+        "dx": -4,
+        "dy": 0,
+        "same_column_as_sn": false,
+        "mean_post_es": -0.361,
+        "pk_1d_es": -0.855,
+        "window_stat": -4.21,
+        "matched_2prf_rise_dchi2": 0.0
+      },
+      {
+        "dx": -4,
+        "dy": 4,
+        "same_column_as_sn": false,
+        "mean_post_es": 0.61,
+        "pk_1d_es": 1.116,
+        "window_stat": 7.55,
+        "matched_2prf_rise_dchi2": 46.09
+      },
+      {
+        "dx": 0,
+        "dy": -4,
+        "same_column_as_sn": true,
+        "mean_post_es": -0.936,
+        "pk_1d_es": -0.913,
+        "window_stat": -11.21,
+        "matched_2prf_rise_dchi2": 0.0
+      },
+      {
+        "dx": 0,
+        "dy": 4,
+        "same_column_as_sn": true,
+        "mean_post_es": 0.313,
+        "pk_1d_es": 1.51,
+        "window_stat": 2.98,
+        "matched_2prf_rise_dchi2": 44.81
+      },
+      {
+        "dx": 4,
+        "dy": -4,
+        "same_column_as_sn": false,
+        "mean_post_es": -3.242,
+        "pk_1d_es": -4.645,
+        "window_stat": -34.52,
+        "matched_2prf_rise_dchi2": 0.0
+      },
+      {
+        "dx": 4,
+        "dy": 0,
+        "same_column_as_sn": false,
+        "mean_post_es": -0.074,
+        "pk_1d_es": -0.424,
+        "window_stat": -0.89,
+        "matched_2prf_rise_dchi2": 2.98
+      },
+      {
+        "dx": 4,
+        "dy": 4,
+        "same_column_as_sn": false,
+        "mean_post_es": -0.115,
+        "pk_1d_es": -0.412,
+        "window_stat": -1.37,
+        "matched_2prf_rise_dchi2": 0.03
+      }
+    ],
+    "overlapping_off_epoch_nulls": [
+      -13.08,
+      -13.29,
+      -14.56,
+      -16.47,
+      -16.11,
+      -13.61,
+      -9.56,
+      -8.92,
+      -6.46,
+      -4.19,
+      -3.85,
+      -0.52,
+      1.8,
+      3.05,
+      3.06,
+      2.97,
+      3.48,
+      22.42,
+      23.96,
+      23.06,
+      23.29,
+      22.76,
+      12.57,
+      3.8,
+      -10.1,
+      -13.24,
+      -14.18
+    ],
+    "caveat": "Controls displaced by 4 px share outer pixels with a 7x7 target stamp; normalized contrasts lack a Gaussian tail calibration."
+  },
+  "skybot_tess_detailed": [
+    {
+      "label": "primary_onset_utc",
+      "jd_utc": 2461286.31432,
+      "tess_http": 204,
+      "tess_valid": true,
+      "tess_n_objects": 0,
+      "status": "valid_tess_empty"
+    },
+    {
+      "label": "onset_plus_8h_utc",
+      "jd_utc": 2461286.647644,
+      "tess_http": 200,
+      "tess_valid": false,
+      "tess_detail": "# Flag: -1",
+      "geocentric_500_http": 204,
+      "geocentric_500_empty": true,
+      "status": "tess_ephemeris_out_of_range_500_fallback"
+    },
+    {
+      "label": "goto_discovery_utc",
+      "jd_utc": 2461288.11497,
+      "tess_http": 204,
+      "tess_valid": true,
+      "tess_n_objects": 0,
+      "status": "valid_tess_empty"
+    },
+    {
+      "label": "discovery_plus_1d_utc",
+      "jd_utc": 2461289.11497,
+      "tess_http": 204,
+      "tess_valid": true,
+      "tess_n_objects": 0,
+      "status": "valid_tess_empty"
+    },
+    {
+      "label": "discovery_plus_2d_utc",
+      "jd_utc": 2461290.11497,
+      "tess_http": 204,
+      "tess_valid": true,
+      "tess_n_objects": 0,
+      "status": "valid_tess_empty"
+    }
+  ],
+  "preliminary_ccsn_selection_note": "SN 2026aaoq was selected from 13 active on-silicon object-sector rows representing 10 distinct 2026 Southern CCSNe (SN 2026qbk, SN 2026fdp, and SN 2026aabq each recur across sectors) passing a <=17.8 mag discovery cut in strike3_ccsn_sbo_results.csv, where SN 2026aaoq had the largest preliminary peak statistic (50.2). The earlier automated 6-hr threshold crossing at -8.82 d occurred during elevated outer-sky background (median 355.56 e-/s at -8.82 d and 251.68 e-/s at -8.40 d vs 82.13 e-/s near onset; scattered light is plausible, while specific attribution to a perigee tail requires independent engineering telemetry)."
+}

@@ -1,0 +1,146 @@
+{
+  "ra_tns": 20.3870708,
+  "dec_tns": -37.2442436,
+  "horizons_frame": "ICRF / FRAME (equatorial J2000, center 500@0, DE441, TDB)",
+  "sector_clock_checks": {
+    "S105": {
+      "n_q0": 9601,
+      "first_btjd_icrf": 4205.419697,
+      "last_btjd_icrf": 4233.002694,
+      "corr_vs_tesscut_time_sec": [
+        12.474,
+        17.373
+      ]
+    },
+    "S106": {
+      "n_q0": 9686,
+      "first_btjd_icrf": 4233.433288,
+      "last_btjd_icrf": 4261.872519,
+      "corr_vs_tesscut_time_sec": [
+        -21.822,
+        -15.936
+      ]
+    },
+    "S107": {
+      "n_q0": 10481,
+      "first_btjd_icrf": 4262.094752,
+      "last_btjd_icrf": 4290.776333,
+      "corr_vs_tesscut_time_sec": [
+        8.168,
+        17.43
+      ]
+    }
+  },
+  "ground_epochs_tdb": {
+    "goto_last_nondet": {
+      "iso_utc": "2026-08-31T15:17:16.000",
+      "jd_utc": 2461284.136990741,
+      "jd_tdb_geo": 2461284.137791466,
+      "ltt_geo_sec": 344.964,
+      "bjd_tdb": 2461284.141784105,
+      "btjd_tdb": 4284.141784105,
+      "delta_vs_jdutc_sec": 414.147
+    },
+    "atlas_sth_nondet": {
+      "iso_utc": "2026-09-03T00:45:01.000",
+      "jd_utc": 2461286.531261574,
+      "jd_tdb_geo": 2461286.532062299,
+      "ltt_geo_sec": 350.4758,
+      "bjd_tdb": 2461286.536118732,
+      "btjd_tdb": 4286.536118732,
+      "delta_vs_jdutc_sec": 419.658
+    },
+    "goto_discovery": {
+      "iso_utc": "2026-09-04T14:45:33.408",
+      "jd_utc": 2461288.11497,
+      "jd_tdb_geo": 2461288.115770725,
+      "ltt_geo_sec": 353.8047,
+      "bjd_tdb": 2461288.119865687,
+      "btjd_tdb": 4288.119865687,
+      "delta_vs_jdutc_sec": 422.987
+    },
+    "atlas_hko_det": {
+      "iso_utc": "2026-09-05T11:07:22.080",
+      "jd_utc": 2461288.96345,
+      "jd_tdb_geo": 2461288.964250724,
+      "ltt_geo_sec": 355.483,
+      "bjd_tdb": 2461288.968365111,
+      "btjd_tdb": 4288.968365111,
+      "delta_vs_jdutc_sec": 424.666
+    }
+  },
+  "filters_calibration": {
+    "heasarc_tess_v2_photon": {
+      "ab_minus_vega_mag": 0.35954,
+      "pivot_nm": 779.523,
+      "n_samples": 851,
+      "lam_range_nm": [
+        300.0,
+        2000.0
+      ]
+    },
+    "svo_tess_red_energy": {
+      "ab_minus_vega_mag": 0.34924,
+      "pivot_nm": 769.76,
+      "n_samples": 561,
+      "lam_range_nm": [
+        567.0,
+        1127.0
+      ]
+    },
+    "svo_tess_red_photon": {
+      "ab_minus_vega_mag": 0.37163,
+      "pivot_nm": 787.979,
+      "n_samples": 561,
+      "lam_range_nm": [
+        567.0,
+        1127.0
+      ]
+    },
+    "svo_goto_l_photon": {
+      "ab_minus_vega_mag": 0.01121,
+      "pivot_nm": 552.378,
+      "n_samples": 319,
+      "lam_range_nm": [
+        396.0,
+        714.0
+      ]
+    },
+    "svo_atlas_o_photon": {
+      "ab_minus_vega_mag": 0.24446,
+      "pivot_nm": 682.734,
+      "n_samples": 273,
+      "lam_range_nm": [
+        555.0,
+        827.0
+      ]
+    },
+    "files": {
+      "heasarc_tess_v2.csv": {
+        "url": "https://heasarc.gsfc.nasa.gov/docs/tess/data/tess-response-function-v2.0.csv",
+        "bytes": 7700,
+        "sha256": "0751093d8e3384719ead1d1e82bc6423d97c52e602d80fa11176112d0b541928"
+      },
+      "svo_goto_l.dat": {
+        "url": "https://svo2.cab.inta-csic.es/theory/fps/getdata.php?format=ascii&id=GOTO/GOTO.L",
+        "bytes": 7896,
+        "sha256": "c0a7d03e8ea2bb7d775482cfd86c7bbc7fedc60cb157872fbf1bd2d31f17472e"
+      },
+      "svo_tess_red.dat": {
+        "url": "https://svo2.cab.inta-csic.es/theory/fps/getdata.php?format=ascii&id=TESS/TESS.Red",
+        "bytes": 9139,
+        "sha256": "f215b4c81ebc5c494289138ba2cfa79b43029941a8137ec2b44f47aebc61cff4"
+      },
+      "svo_atlas_o.dat": {
+        "url": "https://svo2.cab.inta-csic.es/theory/fps/getdata.php?format=ascii&id=Misc/Atlas.orange",
+        "bytes": 3003,
+        "sha256": "2b12d2673a517b206284c3e84d237c3dc27c9adc920daa8ada020e20d034fe33"
+      },
+      "calspec_vega_stis_011.fits": {
+        "url": "https://ssb.stsci.edu/trds/calspec/alpha_lyr_stis_011.fits",
+        "bytes": 288000,
+        "sha256": "60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa"
+      }
+    }
+  }
+}

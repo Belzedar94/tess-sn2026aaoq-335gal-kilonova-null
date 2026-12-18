@@ -1,0 +1,1038 @@
+{
+  "source_archive": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/",
+  "n_unique_prf_files_used": 78,
+  "all_used_updated_2_0": true,
+  "n_total_cached_prf_files": 84,
+  "all_cached_prf_list_sha256": "cde3918b2909b4ec2407ee299e006d448c98389f31125f748957f7965e48e05d",
+  "prf_files": {
+    "tess2019107181900-prf-1-1-row0001-col1069.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 1,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "0ae238bdae915f5845a7638151375bd7ca8c37c1b8202cb94a22cf6cb0592ff8"
+    },
+    "tess2019107181900-prf-1-1-row0001-col1580.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 1,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "5ddc27d7543da73f66fe8044bd5fa992bd6a931cab2a63ff9cf508cb08f41026"
+    },
+    "tess2019107181900-prf-1-1-row0513-col1069.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 513,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "e530143447f31f0ba57c7e7f1c02794d23aca81209f0d3550c699c643fd5e289"
+    },
+    "tess2019107181900-prf-1-1-row0513-col1580.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 513,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "6bcfa77726b8b97839b26e437b372f7911f1df634869f08f63116b79d23ad69f"
+    },
+    "tess2019107181900-prf-1-1-row1025-col0045.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 1025,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "7edf3b0c7761ada90ca3d8918e9160f9227e9bcfe3b9676f70840a596aa3385d"
+    },
+    "tess2019107181900-prf-1-1-row1025-col0557.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 1025,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "859f01a33c1fd76aaf37ef55ec22c5cf7bb7abff29b38e1e33fbb94ad091f84c"
+    },
+    "tess2019107181900-prf-1-1-row1025-col1069.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 1025,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "d2274f9986966a10dfb4124253c286ae20d8e55500a6a13c27bb3fed29f9fc7a"
+    },
+    "tess2019107181900-prf-1-1-row1025-col1580.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 1025,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "9ba0eb57544982990fda59ea12f18b02a5f9ec2b9bbf52a4de97a585003537a3"
+    },
+    "tess2019107181900-prf-1-1-row1536-col0045.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 1536,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "ffcf6a1304b2081ad6a15f593575f083f159cc44464df161309dd416d1831fc4"
+    },
+    "tess2019107181900-prf-1-1-row1536-col0557.fits": {
+      "camera": 1,
+      "ccd": 1,
+      "row": 1536,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "0a61e445e6014700c8dfb83d0f89eb2b7dca44cf93d4884d90ea17dea2ebb6fd"
+    },
+    "tess2019107181900-prf-1-3-row0513-col1580.fits": {
+      "camera": 1,
+      "ccd": 3,
+      "row": 513,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "223d4d5ad968cbce47d7bf08d69956de65f278ce76ef06227b817a69e9dc7189"
+    },
+    "tess2019107181900-prf-1-3-row0513-col2092.fits": {
+      "camera": 1,
+      "ccd": 3,
+      "row": 513,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "64233ce73664685a3d1995143c94742ef77a3c34f85de9e04e2c63f7abc88813"
+    },
+    "tess2019107181900-prf-1-3-row1025-col1580.fits": {
+      "camera": 1,
+      "ccd": 3,
+      "row": 1025,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "54d8428878cb88ab453967503228c9b2426d2cdf63690bc25de7fd7374ac66f8"
+    },
+    "tess2019107181900-prf-1-3-row1025-col2092.fits": {
+      "camera": 1,
+      "ccd": 3,
+      "row": 1025,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "b5b225f053a4885d0877516c885fe540bfae867c3234a4b9d41256627fbd72f7"
+    },
+    "tess2019107181900-prf-1-4-row0513-col1580.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 513,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "2c0dee1967201ffd18eeeab92d9a5969a5944422a7885d86f66dc96c0a69fc18"
+    },
+    "tess2019107181900-prf-1-4-row0513-col2092.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 513,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "ae7ace14b673f28d72c01269fbf3763b03048ab88ca20d32a7b23b0ef96d8154"
+    },
+    "tess2019107181900-prf-1-4-row1025-col0557.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 1025,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "d967a3889e0e8a0a50ce8ee58d900074a2e17d698f1c56c3b413024f916bbdb4"
+    },
+    "tess2019107181900-prf-1-4-row1025-col1069.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 1025,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "5d713e1fc5d4e7fab61383eb35ad175246486472ae2ab41e9a87b3e5d813798f"
+    },
+    "tess2019107181900-prf-1-4-row1025-col1580.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 1025,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "68f7c4b028a9646232aaac78ba4dffbfdbe64b457a3e762ef35d6b335aea2918"
+    },
+    "tess2019107181900-prf-1-4-row1025-col2092.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 1025,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "6c8f9e3cc90fddc02aabfb5224d14e5817570509b2e83ed7da6560da915e551c"
+    },
+    "tess2019107181900-prf-1-4-row1536-col0557.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 1536,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "21f3744edbe25ef1d00f3d73dbfd3f5dfd79be9fb34a4425bfcc96ae702fdbd7"
+    },
+    "tess2019107181900-prf-1-4-row1536-col1069.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 1536,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "b90bbac602d016b397c88439b1b3271695d59f4eefeb46c95fef45e13a1ac42e"
+    },
+    "tess2019107181900-prf-1-4-row2048-col0557.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 2048,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "b35ce9fed238495a6df6a55210f8d12cf99d8a4e35b0be0db440401a400b4a53"
+    },
+    "tess2019107181900-prf-1-4-row2048-col1069.fits": {
+      "camera": 1,
+      "ccd": 4,
+      "row": 2048,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "eff042ed999570a0a4f79a0f476c838a4b6d189f383bb79d88bd1241d16ad101"
+    },
+    "tess2019107181900-prf-2-1-row0513-col1069.fits": {
+      "camera": 2,
+      "ccd": 1,
+      "row": 513,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "febbc71e061749030515e33295f29e454e302d7745c7aa0b825027d43d706f90"
+    },
+    "tess2019107181900-prf-2-1-row0513-col1580.fits": {
+      "camera": 2,
+      "ccd": 1,
+      "row": 513,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "9838345734dc4b159403ff342446a0aeee470329622e20da4e2b3ae3ba22446e"
+    },
+    "tess2019107181900-prf-2-1-row0513-col2092.fits": {
+      "camera": 2,
+      "ccd": 1,
+      "row": 513,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "12826b4caf15d028a2df21c172ecf03e2c5fe8c02285d62181f56a83c4ccd7e5"
+    },
+    "tess2019107181900-prf-2-1-row1025-col1069.fits": {
+      "camera": 2,
+      "ccd": 1,
+      "row": 1025,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "f90f7766bd50aa69c898aabfda84b74c9e9b20b3848a645e4dd38af1c7f36f65"
+    },
+    "tess2019107181900-prf-2-1-row1025-col1580.fits": {
+      "camera": 2,
+      "ccd": 1,
+      "row": 1025,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "aef2021d6adfe00745af51a4f4f283a09482e298ec4a478fcecce5188e506592"
+    },
+    "tess2019107181900-prf-2-1-row1025-col2092.fits": {
+      "camera": 2,
+      "ccd": 1,
+      "row": 1025,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "25c79d5c02c8e478ec9c85da920a78472681f91827becc4690135a87e13234ce"
+    },
+    "tess2019107181900-prf-2-1-row1536-col1580.fits": {
+      "camera": 2,
+      "ccd": 1,
+      "row": 1536,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "9053dc3496384945082ccf6e60b21274729b9d2f0cf2733c6c35cf53c8dfc117"
+    },
+    "tess2019107181900-prf-2-1-row1536-col2092.fits": {
+      "camera": 2,
+      "ccd": 1,
+      "row": 1536,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "9227ba71eaab7ef1e1730939ee3379eed4df4a38956dfdfbff9660eb868b7a5b"
+    },
+    "tess2019107181900-prf-2-3-row0513-col1580.fits": {
+      "camera": 2,
+      "ccd": 3,
+      "row": 513,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "22156de670b2295b4d679c9dc73752fc93cc2cefc05710eaa0f361fdfd1cb105"
+    },
+    "tess2019107181900-prf-2-3-row0513-col2092.fits": {
+      "camera": 2,
+      "ccd": 3,
+      "row": 513,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "beb8e221a35750d4d4ba5d5fb60ebf8dadc8819f4d21fdb356b9fa41da0b57db"
+    },
+    "tess2019107181900-prf-2-3-row1025-col1580.fits": {
+      "camera": 2,
+      "ccd": 3,
+      "row": 1025,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "7d983afdd8dce91e7e6f53de5b254ed5d44ddba3f1d95260bfecf324a499879b"
+    },
+    "tess2019107181900-prf-2-3-row1025-col2092.fits": {
+      "camera": 2,
+      "ccd": 3,
+      "row": 1025,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "ac23cd7a3e87b562fbb2e32811844dc4a293cdfb0684e618a5271bb1b9528026"
+    },
+    "tess2019107181900-prf-2-4-row0001-col1069.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "ee0a062ad02f60fa07492253c51dd47bd96bfb0543844ee34a943e5827f684a5"
+    },
+    "tess2019107181900-prf-2-4-row0001-col1580.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "e9081362c3ef915261c9b4e7442fe92733607e9c20f95542e4e370feb196a885"
+    },
+    "tess2019107181900-prf-2-4-row0513-col0045.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 513,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "d42fd7396bb2c2759b07ae22726bad6faa99f7a50d94b084ab5cd6e2f42c701b"
+    },
+    "tess2019107181900-prf-2-4-row0513-col0557.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 513,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "393c0898ecffa06dba837029d9ec8dba5364163b04a1a2ff67be5be14789bbd9"
+    },
+    "tess2019107181900-prf-2-4-row0513-col1069.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 513,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "54ee94f6d40f7b77f8a35f0f9009f860cfb490d53b5123ea445820856f00dd80"
+    },
+    "tess2019107181900-prf-2-4-row0513-col1580.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 513,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "17eb960bc4ef9ee84693eb22bea5889f80307b459adaea1e6df6a71f37fb1aff"
+    },
+    "tess2019107181900-prf-2-4-row1025-col0045.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1025,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "9c3de987bce0dfd690aa8f9de21f229d5dd3bf745bc01dd3324924e68df9453f"
+    },
+    "tess2019107181900-prf-2-4-row1025-col0557.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1025,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "e3d6738d87f9db574b9eed5620d79b3e9f8a18194b383d0428cb2d51516d6edd"
+    },
+    "tess2019107181900-prf-2-4-row1025-col1069.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1025,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "eef35e9a1d608c011e095a85e541a56351d3bbba852b2279cda7bcf40c8cf3be"
+    },
+    "tess2019107181900-prf-2-4-row1025-col1580.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1025,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "904bfe396ecfc1942058a4c3352b54675c29fc01fe5885be4f6ac929f4f3333e"
+    },
+    "tess2019107181900-prf-2-4-row1025-col2092.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1025,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "52204270f1ef9c8bd4f8650ae38aaf673b867025594d57205f5cdb1803d45450"
+    },
+    "tess2019107181900-prf-2-4-row1536-col1580.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1536,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "127bcf68dee0936d7aae782317500dbfb44a25b8570bbaa69e1fe08de0b63ffc"
+    },
+    "tess2019107181900-prf-2-4-row1536-col2092.fits": {
+      "camera": 2,
+      "ccd": 4,
+      "row": 1536,
+      "col": 2092,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "1d0e7179b34994c01b7f3e2015ff53ec890a7c71bf6d697b7d993a6c8f9f3225"
+    },
+    "tess2019107181900-prf-3-2-row0001-col0557.fits": {
+      "camera": 3,
+      "ccd": 2,
+      "row": 1,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "3a15aa2b0ada0e56570d2ab3033fa0425e569544dc35eb19020605482655c752"
+    },
+    "tess2019107181900-prf-3-2-row0001-col1069.fits": {
+      "camera": 3,
+      "ccd": 2,
+      "row": 1,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "4b58e3406ea1110be757378c695ab9b88722fe8ba4ae5b8c64e228384792d562"
+    },
+    "tess2019107181900-prf-3-2-row0513-col0557.fits": {
+      "camera": 3,
+      "ccd": 2,
+      "row": 513,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "4dd48de26f06fd5a7ee712e55d94c6665f3d0fd2e272a2d322527ea39e2733b5"
+    },
+    "tess2019107181900-prf-3-2-row0513-col1069.fits": {
+      "camera": 3,
+      "ccd": 2,
+      "row": 513,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "599e698465e81e622b6fd791e4d142eaacbc7e858dc4f8a2ae2353eb2480f592"
+    },
+    "tess2019107181900-prf-3-3-row1025-col0045.fits": {
+      "camera": 3,
+      "ccd": 3,
+      "row": 1025,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "38b69b97a84dc3df3de8be0eaf8a8f40be6513da6490d62263364154f177cf4a"
+    },
+    "tess2019107181900-prf-3-3-row1025-col0557.fits": {
+      "camera": 3,
+      "ccd": 3,
+      "row": 1025,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "8d235121bd2db14730b4610f03f04aed42008234630322f78fc08bcf73107593"
+    },
+    "tess2019107181900-prf-3-3-row1536-col0045.fits": {
+      "camera": 3,
+      "ccd": 3,
+      "row": 1536,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "742e264344ebaac72300fa90ddc80527d4add0d2f6f08d651f3b5cde20c7541d"
+    },
+    "tess2019107181900-prf-3-3-row1536-col0557.fits": {
+      "camera": 3,
+      "ccd": 3,
+      "row": 1536,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "92bfd01daa5836da3336c8ecb1eea74e914da9a3b6fa8cde3bc7a5c3473f7a6e"
+    },
+    "tess2019107181900-prf-3-3-row2048-col0045.fits": {
+      "camera": 3,
+      "ccd": 3,
+      "row": 2048,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "fdaade8142d9b0ff2dbb46b6fa85ef9066dc73c4bee8599c727381b449ee320f"
+    },
+    "tess2019107181900-prf-3-3-row2048-col0557.fits": {
+      "camera": 3,
+      "ccd": 3,
+      "row": 2048,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "c1e01fb55d82afd7207f06274906bf7355a46c703ff3b9350ef92632daed3583"
+    },
+    "tess2019107181900-prf-3-4-row0001-col0557.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 1,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "5dd7353c3ce64a10b3bcd297bf21902c28730470de4ddd16aa9d49539ca45d56"
+    },
+    "tess2019107181900-prf-3-4-row0001-col1069.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 1,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "6633af2b3c4c14689e7a560575f4656f8d1a9921cc7254cb2fe6d1bc52f47322"
+    },
+    "tess2019107181900-prf-3-4-row0513-col0557.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 513,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "dea69a852cf4853f1082781c3d720d219f567c84d65b3a396ff10a54a53a61c6"
+    },
+    "tess2019107181900-prf-3-4-row0513-col1069.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 513,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "32466db7264544d608beca6e82dbced3c311358d2cc913076d42cd2d353d5076"
+    },
+    "tess2019107181900-prf-3-4-row0513-col1580.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 513,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "5204d6618b416c1ad518d4ef694ea1674f9de5d72ee18fb2142ddf512eff0f3d"
+    },
+    "tess2019107181900-prf-3-4-row1025-col0045.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 1025,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "dc9b3e4799a0677c1633cc2b94a5abf71e9452621234edd65f12b953149e84ca"
+    },
+    "tess2019107181900-prf-3-4-row1025-col0557.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 1025,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "89cdafffbcd70a83bf703503e437ac55cb4431eea0962d4143a1265109a03562"
+    },
+    "tess2019107181900-prf-3-4-row1025-col1069.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 1025,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "4d157d93a8ab9804c15d4cd7c05c2db268b975b67e0461556a22457dfdadc9c6"
+    },
+    "tess2019107181900-prf-3-4-row1025-col1580.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 1025,
+      "col": 1580,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "3d4826c8adf8d40e516ab4990b0a1f84828d793ac3e3e2316a60f011ddb31d9b"
+    },
+    "tess2019107181900-prf-3-4-row1536-col0045.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 1536,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "2ff02b0f07c6030b6b547a879cad8cdacf9abc1dc22cd077047ce18a14f810fe"
+    },
+    "tess2019107181900-prf-3-4-row1536-col0557.fits": {
+      "camera": 3,
+      "ccd": 4,
+      "row": 1536,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "9df587dfafacb497de1fda595762551968268dc699ea00b0e8a9857026161e22"
+    },
+    "tess2019107181900-prf-4-1-row0001-col0557.fits": {
+      "camera": 4,
+      "ccd": 1,
+      "row": 1,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "1926cfef18691610fe771bd243e832bf29533aaf68ed41dfdc49fe1ada2ac8ee"
+    },
+    "tess2019107181900-prf-4-1-row0001-col1069.fits": {
+      "camera": 4,
+      "ccd": 1,
+      "row": 1,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "9a36d9cf7ee8bb5bf7981ea5fb1819fd0df6d9b3e20c02a097dc211c5395a31e"
+    },
+    "tess2019107181900-prf-4-1-row0513-col0557.fits": {
+      "camera": 4,
+      "ccd": 1,
+      "row": 513,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "d2be3f28886f1fc9b5f606febe097ae0e16d1d34feb7ab3e1f18d5844edf9e80"
+    },
+    "tess2019107181900-prf-4-1-row0513-col1069.fits": {
+      "camera": 4,
+      "ccd": 1,
+      "row": 513,
+      "col": 1069,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "b1857886049b09d3b969212202690c56f04d9b9dd719d922d0bad52390cb425f"
+    },
+    "tess2019107181900-prf-4-1-row1536-col0045.fits": {
+      "camera": 4,
+      "ccd": 1,
+      "row": 1536,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "63c9681a8da0ab57ca7ce58bd293bce5abe3db4b6916c726c023f5e143b0ef39"
+    },
+    "tess2019107181900-prf-4-1-row1536-col0557.fits": {
+      "camera": 4,
+      "ccd": 1,
+      "row": 1536,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "d9e4804d9d02e8d34057837a9f2d3e838872d6736de93b4aa68efb443c6b7fe5"
+    },
+    "tess2019107181900-prf-4-1-row2048-col0045.fits": {
+      "camera": 4,
+      "ccd": 1,
+      "row": 2048,
+      "col": 45,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "855d8da433a19fad75324f92963a5b6f8c660cf15aaf5bb2e2101bfc53fcc3f9"
+    },
+    "tess2019107181900-prf-4-1-row2048-col0557.fits": {
+      "camera": 4,
+      "ccd": 1,
+      "row": 2048,
+      "col": 557,
+      "updated_2_0": true,
+      "bytes": 230400,
+      "sha256": "ec16852d4a34c36cb611bd1fbfb9da0b401eb631aae540d84bc8d5d3120d9097"
+    }
+  },
+  "host_to_prf_mapping": [
+    {
+      "host": "SN2026aaoq_S107",
+      "camera": 2,
+      "ccd": 4,
+      "x_det": 1365.0865,
+      "y_det": 653.1287,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-4-row0513-col1069.fits",
+        "tess2019107181900-prf-2-4-row0513-col1580.fits",
+        "tess2019107181900-prf-2-4-row1025-col1069.fits",
+        "tess2019107181900-prf-2-4-row1025-col1580.fits"
+      ]
+    },
+    {
+      "host": "NGC3606",
+      "camera": 2,
+      "ccd": 3,
+      "x_det": 1932.42,
+      "y_det": 758.98,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-3-row0513-col1580.fits",
+        "tess2019107181900-prf-2-3-row0513-col2092.fits",
+        "tess2019107181900-prf-2-3-row1025-col1580.fits",
+        "tess2019107181900-prf-2-3-row1025-col2092.fits"
+      ]
+    },
+    {
+      "host": "NGC5333",
+      "camera": 1,
+      "ccd": 1,
+      "x_det": 1390.35,
+      "y_det": 717.42,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-1-1-row0513-col1069.fits",
+        "tess2019107181900-prf-1-1-row0513-col1580.fits",
+        "tess2019107181900-prf-1-1-row1025-col1069.fits",
+        "tess2019107181900-prf-1-1-row1025-col1580.fits"
+      ]
+    },
+    {
+      "host": "NGC6000",
+      "camera": 3,
+      "ccd": 3,
+      "x_det": 454.73,
+      "y_det": 2046.15,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-3-3-row1536-col0045.fits",
+        "tess2019107181900-prf-3-3-row1536-col0557.fits",
+        "tess2019107181900-prf-3-3-row2048-col0045.fits",
+        "tess2019107181900-prf-3-3-row2048-col0557.fits"
+      ]
+    },
+    {
+      "host": "NGC6868",
+      "camera": 1,
+      "ccd": 4,
+      "x_det": 828.72,
+      "y_det": 1801.1,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-1-4-row1536-col0557.fits",
+        "tess2019107181900-prf-1-4-row1536-col1069.fits",
+        "tess2019107181900-prf-1-4-row2048-col0557.fits",
+        "tess2019107181900-prf-1-4-row2048-col1069.fits"
+      ]
+    },
+    {
+      "host": "NGC7097",
+      "camera": 1,
+      "ccd": 4,
+      "x_det": 1737.85,
+      "y_det": 853.88,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-1-4-row0513-col1580.fits",
+        "tess2019107181900-prf-1-4-row0513-col2092.fits",
+        "tess2019107181900-prf-1-4-row1025-col1580.fits",
+        "tess2019107181900-prf-1-4-row1025-col2092.fits"
+      ]
+    },
+    {
+      "host": "NGC7168",
+      "camera": 2,
+      "ccd": 4,
+      "x_det": 177.99,
+      "y_det": 742.49,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-4-row0513-col0045.fits",
+        "tess2019107181900-prf-2-4-row0513-col0557.fits",
+        "tess2019107181900-prf-2-4-row1025-col0045.fits",
+        "tess2019107181900-prf-2-4-row1025-col0557.fits"
+      ]
+    },
+    {
+      "host": "NGC7172",
+      "camera": 1,
+      "ccd": 3,
+      "x_det": 1898.18,
+      "y_det": 701.01,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-1-3-row0513-col1580.fits",
+        "tess2019107181900-prf-1-3-row0513-col2092.fits",
+        "tess2019107181900-prf-1-3-row1025-col1580.fits",
+        "tess2019107181900-prf-1-3-row1025-col2092.fits"
+      ]
+    },
+    {
+      "host": "NGC7552",
+      "camera": 1,
+      "ccd": 1,
+      "x_det": 1525.99,
+      "y_det": 492.57,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-1-1-row0001-col1069.fits",
+        "tess2019107181900-prf-1-1-row0001-col1580.fits",
+        "tess2019107181900-prf-1-1-row0513-col1069.fits",
+        "tess2019107181900-prf-1-1-row0513-col1580.fits"
+      ]
+    },
+    {
+      "host": "ESO136-017",
+      "camera": 2,
+      "ccd": 4,
+      "x_det": 1235.76,
+      "y_det": 102.39,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-4-row0001-col1069.fits",
+        "tess2019107181900-prf-2-4-row0001-col1580.fits",
+        "tess2019107181900-prf-2-4-row0513-col1069.fits",
+        "tess2019107181900-prf-2-4-row0513-col1580.fits"
+      ]
+    },
+    {
+      "host": "ESO175-001",
+      "camera": 2,
+      "ccd": 4,
+      "x_det": 914.7,
+      "y_det": 575.97,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-4-row0513-col0557.fits",
+        "tess2019107181900-prf-2-4-row0513-col1069.fits",
+        "tess2019107181900-prf-2-4-row1025-col0557.fits",
+        "tess2019107181900-prf-2-4-row1025-col1069.fits"
+      ]
+    },
+    {
+      "host": "ESO274-006",
+      "camera": 1,
+      "ccd": 4,
+      "x_det": 901.45,
+      "y_det": 1119.17,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-1-4-row1025-col0557.fits",
+        "tess2019107181900-prf-1-4-row1025-col1069.fits",
+        "tess2019107181900-prf-1-4-row1536-col0557.fits",
+        "tess2019107181900-prf-1-4-row1536-col1069.fits"
+      ]
+    },
+    {
+      "host": "IC5250B",
+      "camera": 3,
+      "ccd": 2,
+      "x_det": 825.43,
+      "y_det": 348.75,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-3-2-row0001-col0557.fits",
+        "tess2019107181900-prf-3-2-row0001-col1069.fits",
+        "tess2019107181900-prf-3-2-row0513-col0557.fits",
+        "tess2019107181900-prf-3-2-row0513-col1069.fits"
+      ]
+    },
+    {
+      "host": "NGC5761",
+      "camera": 2,
+      "ccd": 1,
+      "x_det": 1348.13,
+      "y_det": 598.01,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-1-row0513-col1069.fits",
+        "tess2019107181900-prf-2-1-row0513-col1580.fits",
+        "tess2019107181900-prf-2-1-row1025-col1069.fits",
+        "tess2019107181900-prf-2-1-row1025-col1580.fits"
+      ]
+    },
+    {
+      "host": "NGC6407",
+      "camera": 1,
+      "ccd": 1,
+      "x_det": 157.05,
+      "y_det": 1128.15,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-1-1-row1025-col0045.fits",
+        "tess2019107181900-prf-1-1-row1025-col0557.fits",
+        "tess2019107181900-prf-1-1-row1536-col0045.fits",
+        "tess2019107181900-prf-1-1-row1536-col0557.fits"
+      ]
+    },
+    {
+      "host": "NGC7196",
+      "camera": 2,
+      "ccd": 3,
+      "x_det": 2047.48,
+      "y_det": 785.56,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-3-row0513-col1580.fits",
+        "tess2019107181900-prf-2-3-row0513-col2092.fits",
+        "tess2019107181900-prf-2-3-row1025-col1580.fits",
+        "tess2019107181900-prf-2-3-row1025-col2092.fits"
+      ]
+    },
+    {
+      "host": "PGC087418",
+      "camera": 2,
+      "ccd": 4,
+      "x_det": 1656.29,
+      "y_det": 1235.97,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-4-row1025-col1580.fits",
+        "tess2019107181900-prf-2-4-row1025-col2092.fits",
+        "tess2019107181900-prf-2-4-row1536-col1580.fits",
+        "tess2019107181900-prf-2-4-row1536-col2092.fits"
+      ]
+    },
+    {
+      "host": "ESO373-003",
+      "camera": 3,
+      "ccd": 4,
+      "x_det": 358.71,
+      "y_det": 1432.25,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-3-4-row1025-col0045.fits",
+        "tess2019107181900-prf-3-4-row1025-col0557.fits",
+        "tess2019107181900-prf-3-4-row1536-col0045.fits",
+        "tess2019107181900-prf-3-4-row1536-col0557.fits"
+      ]
+    },
+    {
+      "host": "ESO494-025",
+      "camera": 2,
+      "ccd": 1,
+      "x_det": 1854.01,
+      "y_det": 573.39,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-1-row0513-col1580.fits",
+        "tess2019107181900-prf-2-1-row0513-col2092.fits",
+        "tess2019107181900-prf-2-1-row1025-col1580.fits",
+        "tess2019107181900-prf-2-1-row1025-col2092.fits"
+      ]
+    },
+    {
+      "host": "NGC3087",
+      "camera": 3,
+      "ccd": 4,
+      "x_det": 1204.25,
+      "y_det": 644.29,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-3-4-row0513-col1069.fits",
+        "tess2019107181900-prf-3-4-row0513-col1580.fits",
+        "tess2019107181900-prf-3-4-row1025-col1069.fits",
+        "tess2019107181900-prf-3-4-row1025-col1580.fits"
+      ]
+    },
+    {
+      "host": "NGC3224",
+      "camera": 4,
+      "ccd": 1,
+      "x_det": 620.8,
+      "y_det": 147.86,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-4-1-row0001-col0557.fits",
+        "tess2019107181900-prf-4-1-row0001-col1069.fits",
+        "tess2019107181900-prf-4-1-row0513-col0557.fits",
+        "tess2019107181900-prf-4-1-row0513-col1069.fits"
+      ]
+    },
+    {
+      "host": "NGC3557B",
+      "camera": 4,
+      "ccd": 1,
+      "x_det": 536.54,
+      "y_det": 1922.31,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-4-1-row1536-col0045.fits",
+        "tess2019107181900-prf-4-1-row1536-col0557.fits",
+        "tess2019107181900-prf-4-1-row2048-col0045.fits",
+        "tess2019107181900-prf-4-1-row2048-col0557.fits"
+      ]
+    },
+    {
+      "host": "PGC078984",
+      "camera": 2,
+      "ccd": 1,
+      "x_det": 2023.21,
+      "y_det": 1327.67,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-2-1-row1025-col1580.fits",
+        "tess2019107181900-prf-2-1-row1025-col2092.fits",
+        "tess2019107181900-prf-2-1-row1536-col1580.fits",
+        "tess2019107181900-prf-2-1-row1536-col2092.fits"
+      ]
+    },
+    {
+      "host": "NGC1567",
+      "camera": 3,
+      "ccd": 3,
+      "x_det": 65.92,
+      "y_det": 1260.54,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-3-3-row1025-col0045.fits",
+        "tess2019107181900-prf-3-3-row1025-col0557.fits",
+        "tess2019107181900-prf-3-3-row1536-col0045.fits",
+        "tess2019107181900-prf-3-3-row1536-col0557.fits"
+      ]
+    },
+    {
+      "host": "NGC2191",
+      "camera": 3,
+      "ccd": 4,
+      "x_det": 800.6,
+      "y_det": 244.84,
+      "bounding_prf_files": [
+        "tess2019107181900-prf-3-4-row0001-col0557.fits",
+        "tess2019107181900-prf-3-4-row0001-col1069.fits",
+        "tess2019107181900-prf-3-4-row0513-col0557.fits",
+        "tess2019107181900-prf-3-4-row0513-col1069.fits"
+      ]
+    }
+  ]
+}

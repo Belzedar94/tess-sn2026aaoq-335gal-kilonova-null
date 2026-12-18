@@ -1,0 +1,25 @@
+platform: Windows-10-10.0.19045-SP0
+python: 3.12.0
+numpy: 2.3.5
+scipy: 1.18.0
+pandas: 3.1.2
+pyarrow: 26.0.1
+astropy: 8.0.3
+matplotlib: 3.10.8
+httpx: 0.28.1
+replay_command: PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B -W error::RuntimeWarning reproduce_all.py --check-manifest
+prose_regen_command: python -B -W error::RuntimeWarning code/generate_docs_v7.py
+upstream_8a_command: python -B -W error::RuntimeWarning code/step8a_v6_clock_regression_and_reextract.py --inputs-dir inputs --cache-dir <ccsn_fits_dir> --prf-cache <prf_cache_dir> --out-dir <out_dir>
+upstream_8b_command: python -B -W error::RuntimeWarning code/step8b_v7_physics_precursors_and_prf_manifest.py --inputs-dir inputs --cache-dir <ccsn_fits_dir> --prf-cache <prf_cache_dir> --out-dir <out_dir>
+upstream_7d_command: python -B -W error::RuntimeWarning code/step7d_v6_stratified_kn_cal.py --inputs-dir inputs --cache-dir <cal24_fits_dir> --prf-cache <prf_cache_dir> --out-dir <out_dir>
+spoc_prf_scientific_subset_count: 78
+spoc_prf_78_used_list_sha256: 910404aca1050523e787c3405faccf3d05f878515f0481bcba078b323e044e97
+spoc_prf_local_cache_count: 84
+spoc_prf_84_local_list_sha256: cde3918b2909b4ec2407ee299e006d448c98389f31125f748957f7965e48e05d
+spoc_prf_6_unused_local_cache_note: Six additional unused cam1_ccd4 FITS nodes from https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd4/ sit in the local 84-file cache; they affect only n_total_cached_prf_files and all_cached_prf_list_sha256, with zero effect on any of the 25 interpolated target PRFs or scientific outputs.
+spoc_prf_unused_extra_file: tess2019107181900-prf-1-4-row0001-col1069.fits 09a6f23b26fbd90af2b3144ce22af71053c323824fe153e3a3ef51efefe40d7b
+spoc_prf_unused_extra_file: tess2019107181900-prf-1-4-row0001-col1580.fits 732e2e998e6011517d2342a08e8af2c2dd6d7f3a4d83fa83b771330047e48ee3
+spoc_prf_unused_extra_file: tess2019107181900-prf-1-4-row0513-col0045.fits 0cf3feb64fa7595838e1c70caf93a62e0c0cf1cbd4dd67a5be39f1a0e9c155b5
+spoc_prf_unused_extra_file: tess2019107181900-prf-1-4-row0513-col0557.fits 7d06e300f840ceb3e6c97164582783485e737d13b71fd198b32a03287212d92b
+spoc_prf_unused_extra_file: tess2019107181900-prf-1-4-row0513-col1069.fits 090214d6bb0a8f205260b2e14e313a7d61009ae98057a795710e81b20debed68
+spoc_prf_unused_extra_file: tess2019107181900-prf-1-4-row1025-col0045.fits 09acdedeee5d23d8822a648c4add40ddb64c94547457ad4b63ff397a512611a1

@@ -1,0 +1,13 @@
+{
+  "n_prior_distinct_centers": 54,
+  "n_survey_queued": 360,
+  "name_overlap_count": 0,
+  "coord_120arcsec_overlap_count": 0,
+  "closest_pair": {
+    "survey_host": "NGC1533",
+    "prior_host": "NGC1546",
+    "sep_arcsec": 2391.504
+  },
+  "min_internal_sep_arcsec": 187.259,
+  "zero_overlap_verified": true
+}
